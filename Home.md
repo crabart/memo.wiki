@@ -10,3 +10,6 @@
 ## テスト
 * [JSON Server使いこなし  第1回 モックサーバーの起動とリソース処理](https://www.codegrid.net/articles/2017-json-server-1/)
 * [JSON Server公式](https://github.com/typicode/json-server)
+
+## JavaScript
+* [JavaScriptのclassでprivateな変数・関数を使う方法があった！](https://pisuke-code.com/js-reproduce-private-in-class/)
