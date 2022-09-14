@@ -16,3 +16,6 @@
 
 ## VSCode
 * [TypeScriptのプロジェクトにESLintとPrettierを併用してVSCodeの保存時に自動フォーマットをする](https://zuma-lab.com/posts/eslint-prettier-settings)
+
+## ESLint
+* [JavaScript のループ内で await したい](https://kuma-emon.com/it/pc/1643/)
