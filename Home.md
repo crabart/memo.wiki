@@ -13,3 +13,6 @@
 
 ## JavaScript
 * [JavaScriptのclassでprivateな変数・関数を使う方法があった！](https://pisuke-code.com/js-reproduce-private-in-class/)
+
+## VSCode
+* [TypeScriptのプロジェクトにESLintとPrettierを併用してVSCodeの保存時に自動フォーマットをする](https://zuma-lab.com/posts/eslint-prettier-settings)
