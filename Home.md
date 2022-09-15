@@ -16,6 +16,7 @@
 
 ## TypeScript
 * [Node.js & TypeScriptのプロジェクト作成](https://typescript-jp.gitbook.io/deep-dive/nodejs)
+* [expressの開発にTypeScriptを利用する](https://qiita.com/zaburo/items/69726cc42ef774990279)
 
 ## VSCode
 * [TypeScriptのプロジェクトにESLintとPrettierを併用してVSCodeの保存時に自動フォーマットをする](https://zuma-lab.com/posts/eslint-prettier-settings)
