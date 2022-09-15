@@ -22,3 +22,6 @@
 
 ## ESLint
 * [JavaScript のループ内で await したい](https://kuma-emon.com/it/pc/1643/)
+
+## github
+* [GitHubでのリンク(issue/pull request/wiki etc)](https://qiita.com/icoxfog417/items/42d1a84439e30b1f0b11)
