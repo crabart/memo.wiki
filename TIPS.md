@@ -28,6 +28,9 @@
 ## ESLint
 * [JavaScript のループ内で await したい](https://kuma-emon.com/it/pc/1643/)
 
+## git
+* [履歴を消さないとやばいとき](https://qiita.com/dtan4/items/34e41e3bd40a43fd8cbf)
+
 ## github
 * [GitHubでのリンク(issue/pull request/wiki etc)](https://qiita.com/icoxfog417/items/42d1a84439e30b1f0b11)
 
