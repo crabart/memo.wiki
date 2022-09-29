@@ -43,3 +43,4 @@
 
 ## nginx
 * (nginx連載5回目: nginxの設定、その3 - locationディレクティブ)[https://heartbeats.jp/hbblog/2012/04/nginx05.html]
+* (Express + Nginxでセッションがうまく動作しない)[https://teratail.com/questions/k6xopykdyihxpo]
