@@ -39,3 +39,6 @@
 
 ## npm
 * [初めてのnpm パッケージ公開](https://qiita.com/TsutomuNakamura/items/f943e0490d509f128ae2)
+
+## nginx
+* (nginx連載5回目: nginxの設定、その3 - locationディレクティブ)[https://heartbeats.jp/hbblog/2012/04/nginx05.html]
