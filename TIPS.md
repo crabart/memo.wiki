@@ -14,6 +14,7 @@
 
 ## JavaScript
 * [JavaScriptのclassでprivateな変数・関数を使う方法があった！](https://pisuke-code.com/js-reproduce-private-in-class/)
+* [JavaScriptでHTTPSなしで暗号化したデータを送りたい。](https://qiita.com/mima_ita/items/c232ab1d17dce0a6eda9)
 
 ## TypeScript
 * [Node.js & TypeScriptのプロジェクト作成](https://typescript-jp.gitbook.io/deep-dive/nodejs)
