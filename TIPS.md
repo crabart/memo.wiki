@@ -29,6 +29,7 @@
 
 ### 単体テスト
 * [TypeScript の単体テストで Jest 使おう](https://qiita.com/okazuki/items/991a068892e946531612)
+* [TypeScript のテストを Jest (ts-jest) でやってみる](https://qiita.com/mangano-ito/items/99dedf88d972e7e631b7)
 
 ## VSCode
 * [TypeScriptのプロジェクトにESLintとPrettierを併用してVSCodeの保存時に自動フォーマットをする](https://zuma-lab.com/posts/eslint-prettier-settings)
