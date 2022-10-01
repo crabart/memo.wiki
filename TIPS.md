@@ -15,6 +15,7 @@
 * [JSON Server公式](https://github.com/typicode/json-server)
 * [Jest公式](https://jestjs.io/ja/)
 * [react-create-appで作成したとき、jestのカバレッジから特定のファイルを除外する方法](https://qiita.com/daiki-kon/items/26b01f379c4bf67656f5)
+* [Coveralls GitHub Action](https://github.com/marketplace/actions/coveralls-github-action)
 
 ## JavaScript
 * [JavaScriptのclassでprivateな変数・関数を使う方法があった！](https://pisuke-code.com/js-reproduce-private-in-class/)
