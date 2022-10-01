@@ -46,8 +46,8 @@
 * [初めてのnpm パッケージ公開](https://qiita.com/TsutomuNakamura/items/f943e0490d509f128ae2)
 
 ## nginx
-* (nginx連載5回目: nginxの設定、その3 - locationディレクティブ)[https://heartbeats.jp/hbblog/2012/04/nginx05.html]
-* (Express + Nginxでセッションがうまく動作しない)[https://teratail.com/questions/k6xopykdyihxpo]
+* [nginx連載5回目: nginxの設定、その3 - locationディレクティブ](https://heartbeats.jp/hbblog/2012/04/nginx05.html)
+* [Express + Nginxでセッションがうまく動作しない](https://teratail.com/questions/k6xopykdyihxpo)
 
 ## CSS
-* (CSSでよく使う指定方法をまとめてみた)[https://qiita.com/kabechiyo13/items/01d6652a5fbfe291595a]
+* [CSSでよく使う指定方法をまとめてみた](https://qiita.com/kabechiyo13/items/01d6652a5fbfe291595a)
