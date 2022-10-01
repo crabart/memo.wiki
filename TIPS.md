@@ -38,6 +38,7 @@
 
 ## github
 * [GitHubでのリンク(issue/pull request/wiki etc)](https://qiita.com/icoxfog417/items/42d1a84439e30b1f0b11)
+* [【GitHub】バッジを貼って README をおしゃれにする](https://qiita.com/kiyo27/items/98d7c4dbfccf52ec1840)
 
 ## Linux
 * [Linuxディレクトリ構造](https://qiita.com/nys9302/items/a8ddeedd3cd9d0deb332)
