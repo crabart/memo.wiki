@@ -18,7 +18,7 @@
 * [react-create-appで作成したとき、jestのカバレッジから特定のファイルを除外する方法](https://qiita.com/daiki-kon/items/26b01f379c4bf67656f5)
 * [Coveralls GitHub Action](https://github.com/marketplace/actions/coveralls-github-action)
 
-### github actions
+### GitHub actions
 * [GitHub Actionsにおけるpathsとpaths-ignoreをベン図で理解する](https://qiita.com/nacam403/items/3e2a5df5e88ba20aa76a)
 
 ## JavaScript
@@ -44,7 +44,7 @@
 ## git
 * [履歴を消さないとやばいとき](https://qiita.com/dtan4/items/34e41e3bd40a43fd8cbf)
 
-## github
+## GitHub
 * [GitHubでのリンク(issue/pull request/wiki etc)](https://qiita.com/icoxfog417/items/42d1a84439e30b1f0b11)
 * [【GitHub】バッジを貼って README をおしゃれにする](https://qiita.com/kiyo27/items/98d7c4dbfccf52ec1840)
 
