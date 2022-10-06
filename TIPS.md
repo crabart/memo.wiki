@@ -18,6 +18,9 @@
 * [react-create-appで作成したとき、jestのカバレッジから特定のファイルを除外する方法](https://qiita.com/daiki-kon/items/26b01f379c4bf67656f5)
 * [Coveralls GitHub Action](https://github.com/marketplace/actions/coveralls-github-action)
 
+### github actions
+* [GitHub Actionsにおけるpathsとpaths-ignoreをベン図で理解する](https://qiita.com/nacam403/items/3e2a5df5e88ba20aa76a)
+
 ## JavaScript
 * [JavaScriptのclassでprivateな変数・関数を使う方法があった！](https://pisuke-code.com/js-reproduce-private-in-class/)
 * [JavaScriptでHTTPSなしで暗号化したデータを送りたい。](https://qiita.com/mima_ita/items/c232ab1d17dce0a6eda9)
