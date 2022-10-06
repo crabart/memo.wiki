@@ -68,3 +68,6 @@
 * [KAGOYA CLOUD](https://www.kagoya.jp/vps/)
 * [Konoha](https://www.conoha.jp/vps/)
 * [お名前](https://www.onamae.com/server/vps/)
+
+## SSL
+* [KingSSL](https://www.kingssl.com/)
