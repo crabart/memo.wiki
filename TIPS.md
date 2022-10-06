@@ -1,4 +1,7 @@
 # TIPS
+## Node.js
+* [nodemailer でメールを送信する方法](https://nodejs.keicode.com/nodejs/nodemailer.php)
+
 ## Next.js
 * [Next.jsでsessionとPassport.js(認証)を使う](https://qiita.com/eretica/items/16c858d4b48013f560ca)
 
