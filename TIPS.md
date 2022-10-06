@@ -63,3 +63,8 @@
 
 ## docker
 * [docker-composeでOS起動時にコンテナを自動起動する方法](https://qiita.com/eijenson/items/25b35916afa38cdf9cea)
+
+## VPS
+* [KAGOYA CLOUD](https://www.kagoya.jp/vps/)
+* [Konoha](https://www.conoha.jp/vps/)
+* [お名前](https://www.onamae.com/server/vps/)
