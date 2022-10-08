@@ -80,3 +80,4 @@
 
 ## c#
 * [C#でZIPファイルを扱えるDotNetZip](http://vvvvb.seesaa.net/article/404267766.html)
+* [ZIPファイルを作成してファイルを圧縮する - DotNetZip を利用 (C#プログラミング)](https://www.ipentec.com/document/csharp-compress-zip-using-dotnetzip)
