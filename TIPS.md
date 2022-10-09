@@ -56,6 +56,7 @@
 
 ## Linux
 * [Linuxディレクトリ構造](https://qiita.com/nys9302/items/a8ddeedd3cd9d0deb332)
+* [VirtualBoxのUbuntuインストールで画面が見切れて困ったときは](https://qiita.com/baggio/items/06e4132e5e0693c4b7ce)
 
 ## npm
 * [初めてのnpm パッケージ公開](https://qiita.com/TsutomuNakamura/items/f943e0490d509f128ae2)
